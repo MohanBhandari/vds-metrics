@@ -249,10 +249,3 @@ If you use VDS in your research, please cite:
 }
 ```
 
-Replace this with your paper's reference when it is available.
-
----
-
-## License
-
-Released under the [MIT License](LICENSE).
