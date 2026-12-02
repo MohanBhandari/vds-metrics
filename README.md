@@ -20,7 +20,6 @@ The package also provides standard metrics (Dice, IoU, precision, recall, specif
 - [How VDS works](#how-vds-works)
 - [Input requirements](#input-requirements)
 - [Troubleshooting](#troubleshooting)
-- [Development](#development)
 - [Citation](#citation)
 - [License](#license)
 
@@ -236,42 +235,6 @@ A score of 1 means the masks are identical in both extent and orientation. A sco
 | `Could not read mask` | Check the file path. In Python on Windows, use raw strings such as `r"E:\folder\mask.png"`. |
 | `GT and Pred masks must have the same size` | Resize one mask so both have the same width and height. |
 | Mask looks empty after loading | Your mask may use values 0/1 instead of 0/255. Load it with NumPy or Pillow and pass the array directly. |
-
----
-
-## Development
-
-```bash
-git clone https://github.com/YOUR_USER/vds-metric.git
-cd vds-metric
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\Activate.ps1
-pip install -e ".[dev]"
-pytest
-```
-
-Project layout:
-
-```
-src/vds_metric/
-├── core.py       # VDS computation (numpy + scipy)
-├── metrics.py    # Dice, IoU, Hausdorff, ...
-├── io.py         # mask loading
-├── viz.py        # 5x2 figure (matplotlib)
-└── cli.py        # vds-metric command
-tests/
-examples/
-```
-
-Build and publish:
-
-```bash
-python -m build
-twine check dist/*
-twine upload dist/*
-```
-
----
 
 ## Citation
 
