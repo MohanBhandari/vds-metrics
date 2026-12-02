@@ -21,7 +21,7 @@ The package also provides standard metrics (Dice, IoU, precision, recall, specif
 - [Input requirements](#input-requirements)
 - [Troubleshooting](#troubleshooting)
 - [Citation](#citation)
-- [License](#license)
+
 
 ---
 
