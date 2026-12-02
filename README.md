@@ -242,10 +242,10 @@ If you use VDS in your research, please cite:
 
 ```bibtex
 @misc{vds_metric,
-  author = {Your Name},
-  title  = {vds-metric: Vector Displacement Similarity for segmentation evaluation},
+  author = {Mohan Bhandari},
+  title  = {Vector Displacement Similarity},
   year   = {2026},
-  url    = {https://github.com/YOUR_USER/vds-metric}
+  url    = {https://github.com/MohanBhandari/vds-metrics}
 }
 ```
 
